@@ -1,0 +1,19 @@
+{
+    "Stylesheet": [
+        "style.mss"
+    ],
+    "Layer": [
+        {
+            "name": "no-crs",
+            "Datasource": {
+                "file": "no-crs.geojson"
+            }
+        },
+        {
+            "name": "with-crs",
+            "Datasource": {
+                "file": "with-crs.geojson"
+            }
+        }
+    ]
+}
