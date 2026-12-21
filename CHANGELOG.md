@@ -1,5 +1,15 @@
 ## CHANGELOG
 
+#### 0.7.2
+
+* Fixed the `srs-shim` (added in 0.7.0) throwing on a GeoJSON file with no
+  `crs` member, which is the normal, spec-conformant case (RFC 7946 dropped
+  `crs` entirely and mandates WGS84) -- this broke loading most modern
+  GeoJSON files. Now defaults to WGS84, consistent with how CSV/KML layers
+  are already handled.
+* Fixed two spots where an error path could call a layer's callback twice
+  (missing `return` before a second call), found while fixing the above.
+
 #### 0.7.1
 
 * Fixed millstone's own package.json (dangling Mapbox references left over from
