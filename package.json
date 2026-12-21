@@ -23,9 +23,8 @@
         "step": "~0.0.5",
         "generic-pool": "~2.4.1",
         "request": "2.x",
-        "srs": "1.x",
-        "zipfile": "~0.5.5",
-        "sqlite3": "4.1.0",
+        "adm-zip": "^0.5.10",
+        "sqlite3": "^5.1.7",
         "mime": "~1.2.11",
         "mkdirp": "~0.5.0",
         "optimist": "~0.6.1"
