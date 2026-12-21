@@ -1,2 +1,15 @@
 .DS_Store
 node_modules
+
+# Several tests extract fixture zips in place and don't clean up fully
+# when an earlier assertion in the same test throws before reaching its
+# own cleanup step.
+test/data/ne_10m_admin_0_boundary_lines_disputed_areas.*
+!test/data/ne_10m_admin_0_boundary_lines_disputed_areas.zip
+test/data/.ne_10m_admin_0_boundary_lines_disputed_areas.zip
+test/macosx-zipped/layers/
+test/nosymlink/pshape.shp
+test/nosymlink/pshape.dbf
+test/nosymlink/pshape.prj
+test/nosymlink/pshape.shx
+test/nosymlink/.pshape.zip

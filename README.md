@@ -1,8 +1,12 @@
 # millstone
 
-[![Build Status](https://secure.travis-ci.org/mapbox/millstone.png?branch=master)](http://travis-ci.org/mapbox/millstone)
-[![Build status](https://ci.appveyor.com/api/projects/status/jtktmdac2g60h1rj)](https://ci.appveyor.com/project/Mapbox/millstone)
-[![Dependencies](https://david-dm.org/mapbox/millstone.png)](https://david-dm.org/mapbox/millstone)
+[millstone](https://github.com/tilemill-project/millstone) is maintained
+here, under the [tilemill-project](https://github.com/tilemill-project)
+organization, as a dependency of [TileMill](https://github.com/tilemill-project/tilemill).
+It was originally written by Mapbox; this fork is no longer tied to
+[Mapbox's own millstone](https://github.com/mapbox/millstone) (unmaintained
+since 2019) or its release history -- versions here follow their own
+numbering going forward. Issues and pull requests belong on this repo.
 
 As of [carto 0.2.0](https://github.com/mapbox/carto), the Carto module expects
 all datasources and resources to be localized - remote references like

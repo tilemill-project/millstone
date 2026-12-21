@@ -1,5 +1,20 @@
 ## CHANGELOG
 
+#### 0.7.1
+
+* Fixed millstone's own package.json (dangling Mapbox references left over from
+  the pre-fork history) and README (clarified that this is a tilemill-project
+  fork, no longer tied to Mapbox's upstream or release history).
+* Fixed a ReDoS vulnerability by upgrading mime from 1.2.11 to 3.x (`mime.extension()`
+  is now `mime.getExtension()`).
+* Fixed CartoURI localization missing URLs with a querystring (#117).
+
+#### 0.7.0
+
+* Replaced the abandoned native `zipfile` and `srs` dependencies, which no
+  longer build against modern Node/V8, with pure-JS shims (`lib/zip-shim.js`,
+  `lib/srs-shim.js`). Bumped sqlite3 to 5.x for the same reason.
+
 #### 0.6.18
 
 * Upgraded to sqlite3 4.0.6.
