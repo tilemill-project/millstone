@@ -1,5 +1,16 @@
 ## CHANGELOG
 
+#### 0.7.3
+
+* Fixed a plain GeoJSON/JSON layer failing with `OGR Plugin: cannot find
+  layer by name 'OGRGeoJSON' in dataset '...'` when its Datasource had a
+  `layer` name saved by an older install. GDAL's GeoJSON driver changed its
+  default layer name across versions (pre-2.2: always the fixed name
+  `OGRGeoJSON`; 2.2+: named after the file), and the bundled Mapnik/GDAL is
+  now much newer than whatever a project's `layer` value may have been
+  saved against. A GeoJSON file always has exactly one layer, so this is
+  now looked up by index instead of trusting a saved name.
+
 #### 0.7.2
 
 * Fixed the `srs-shim` (added in 0.7.0) throwing on a GeoJSON file with no

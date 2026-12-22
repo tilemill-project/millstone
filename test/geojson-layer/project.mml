@@ -1,0 +1,14 @@
+{
+    "Stylesheet": [
+        "style.mss"
+    ],
+    "Layer": [
+        {
+            "name": "stale-layer-name",
+            "Datasource": {
+                "file": "data.geojson",
+                "layer": "OGRGeoJSON"
+            }
+        }
+    ]
+}
